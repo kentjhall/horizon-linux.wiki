@@ -1,0 +1,1 @@
+`CONFIG_HORIZON` should be enabled by default. Please additionally ensure that `CONFIG_TRANSPARENT_HUGEPAGE=n` and `CONFIG_CHECKPOINT_RESTORE=y`.
