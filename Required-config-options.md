@@ -7,4 +7,4 @@ WARNING: unmet direct dependencies detected for MEM_SOFT_DIRTY
   - HORIZON [=y] && ARM64 [=y] && FUTEX [=y]
 ```
 
-`CONFIG_DEBUG_INFO_BTF` seems to break compile (at least, when building on Fedora), so probably easiest to just disable it.
+`CONFIG_DEBUG_INFO_BTF` seems to break compile sometimes (at least, when building on Fedora), so probably easiest to just disable it.
